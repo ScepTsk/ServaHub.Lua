@@ -7,12 +7,11 @@ if backpack then
     if oldTool then oldTool:Destroy() end
 
     local tool = Instance.new("Tool")
-    tool.Name = "Jerk Off R15"
+    tool.Name = "Jerk Off"
     tool.RequiresHandle = false
     tool.Parent = backpack
 
     local currentTrack = nil
-    local animId = "rbxassetid://698251653" -- ID для R15
 
     tool.Equipped:Connect(function()
         local char = player.Character
@@ -20,12 +19,20 @@ if backpack then
         
         if humanoid then
             local anim = Instance.new("Animation")
-            anim.AnimationId = animId
+            
+            local isR15 = humanoid.RigType == Enum.HumanoidRigType.R15
+         
+            if isR15 then
+                anim.AnimationId = "rbxassetid://698251653"
+            else
+                anim.AnimationId = "rbxassetid://72042024"
+            end
             
             currentTrack = humanoid:LoadAnimation(anim)
             currentTrack.Priority = Enum.AnimationPriority.Action4 
             currentTrack.Looped = false 
             currentTrack:Play()
+            
             currentTrack.TimePosition = 0.58
             currentTrack:AdjustSpeed(0.4)
             
@@ -34,6 +41,7 @@ if backpack then
                     if not currentTrack.IsPlaying then
                         break
                     end
+                    
                     if currentTrack.TimePosition >= 0.63 then
                         currentTrack.TimePosition = 0.58
                     end
