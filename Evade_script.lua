@@ -1,143 +1,522 @@
--- Hi I'm ScepTsk 
-local __LC_KEY = "Wos802yarJrOUdch"
-local __LC_PAYLOAD = "bWxhS3BxaG9vY21hbGNET2ZXNkJwSk9yWkdKcXBhR3ZrMWhpaG8xVHZMQ1ZYS09yb2xWZ2Q0Rm1YV3UvcklwcGFWMnB0YTlUV0dPa1ZseU9qVmlCYzJkdXMySnFwYUhKbXBXV3g4R2t2TXFhbzY2eG8xbGVpMjlYbm90MVpYdFVrNnRrWW1xbG9jbTBuRk56Z0ZpTHJHRm9yWmF0YjJ5RG1yQ1drSDVsZW5CZmFzTmlhcVdocjVaWWFZdUFacnloazI2WnJxdDNvY21hbGNETHYybDRaMWhvdUdScW9LR0VhbXlDeDhHa3ZNcWZyWjJqcGxXZnlhZVZYSXgramJ5a2s2dUtibXhtWUcyYVhHS05ZS0s4b1pOdXNKYWplYUhKbXBYQWdMbHBlR2RZYUxoY3FHNVlkVjFZaVhoNmJuVllaMjZ6WWxlbFhJMWhWbDFUd1hCOVkyQm5pb3l4YjFoMWJsaUpjM3h6dGxOV1g2K3ZyM09UaUc1VWNubDhVM0d1VjI2U282SnlrOUNjV0ZXR2oyK1FjMWR1bUtPdGJGVjVYNE9ZejN4amRWWmxick9XcjRhbmhGZFVWY2ZFcEg5dVdsK1lwNzFaWEZhYVlWZUljbkNTeXBwV2ltNnViMXpKbXBXV3NYMXVnYVNUcTJSaWFxV2hyNU9jVTNKMVpZNnNXR210bEo1U1VuV2FvWmg0a1lhUWFWaGRwYmFjYUZWMFhsaGVpRzVyaTJXSHJXUnVzV1JWZzJCcFUzaTVjSGhsVkZ0a1ltcWxvY21hbFpiSHdhU1NibFpqbUdLeFpGV0RZR2xUZU1GbWRhU1RxMlJpYXFXaHIxNWZVOGZCcEx5a2s2dGtqR05vYkkxYlo1YkxrV1Y3VTJOeG1LZWRyVldOVzFKbXg4R2t2S1NUcTJSaWFxV2hyMWhZWG5QQlZIMWpaRnVtbHE5U29ZTlRsWmJId2FTOHBKUEZiYWVmY1dCemtsOWRqbzFqZGxsWnEyRmlwV0pnaDFaaFYyakJwTHlrdmFlaFltcWxvYStXcGFUSHhLU1FjR1pxcHFmT3BhSEptcFdXeDhIS3VKU25uV1JmYWwxZ2JKcVZsc2ZCcEx5a3ZhZFpVMnFnb1l0VGdKYkh3YVM4cEpPcmlwMXFvS0dFYjJGWFZjR2t2S1M5cDFsaVY2VnhoRzZDbHNmQnBKS3dsV1Nqc2FadmpNbU5oWFRKd2FHOGFWOWZyYlpxcGFISnRHcWVlWHhvZFhDRWxhNnhvMWxlaEkxaVZZMTRXSkJwaE1XS2E1ZWxuN2VYWWxXTmVGaVFhV1N0WkY5cWIxS0djNVdheVhOdmRWaFNWYTJ2bzFseGFweVZxOGQ4Y0pCdGg2dWJhcWh1V0hWZFdJbkJ6V0o5ZUpPV1pMQ3BiRzJHWDRKcGhITnRrRmhXZkdTdXEySlNqYlM3d002RXlvQnVWcXRrWW1yTHNjR1lwWlo1Y3FTMVdHWmJycXRpVTF5SFYyaGNqSTJreWFSV1hyQ2p3RzFlZFY5allsaXpyYlJXWVc2bmxxOW1vY21hbFpiSHdhU1NyV2RlbExDanJWT0tVMmxaall4bXZLR1RaS09qckhGVmlIMlZsc2ZCeXJpaW81TnVVbXlscE1sc1dGS0xjbXlCWTFKbnRHSnFwYUd2bHBOaWNwRnVWYUtUbG1Tbm1seU55WnFWbHJHMW9zeWNvWnRpWWxlbFhIUldWSVRId2FTOHlwK3RyS1dlYUc5MWpaVmNnbnhTZTNPVnEyRmlyM0Z0a0k2VmxzZkJ5b09zWjE2VXNNT2JVNHBUYVZtQ2JsTjRaV1pjcmJocW9LR1JYV2xUZVkxemtGbGphYTFpcG1SZWlsYTd3TTZFeW9CdVZxdGtZbXJMWFl0ZmxaYkh3YVM4cEpQRmJhYW9hS0hKbXBXV3g4R2t2S1NUcTRxbXFHaWh5WnFWbHNmQnBMeWtrNnRrWW1xbHQ5QnNYbUtJZkhaemIyQ0hicWl0c0tITlgyaGFobXRzZTFoV1haaTFhS3laYzFoWVZYTjhaN3lxazEydmxxMW9pM21QbjFTSXdiQ0tiMmRzcWJpZWJWcVFqSjlVaU1Hd2RtOWFYNjJWcVhXVGcxMmRibzZQV0gyUlhtaVNxR2hvVkloc2Qzbkh4S1NCY1ZKZHhzVm9jR0NHbXBXV3g4R2t2S1NUcTJSaWFxV2h5WnFWbHNlWGFYbGxaWkhEY0tka1hzbW5sVlNJd1hCOVkyQm5aR0pxcGFISm1wV1d4OEdrdktTVHEyUmlhcVczaTE5ZFlzZDBaWHVrV1dKa1ltcWxvY21hbFpiSHdhUzhwSk9yaXFPY2FGU0lmV2xjZ285U2tZT2hicU9qbWxKV2QxbG1scnJCY1gxamsyZWxwYWx4b2NtYWxaYkh3YVM4cEpPclpHSnFwYmZRa2w5ZGpvMWpkbGxabzVpbHIyOVRpbjJyVW9LUlZJRlloRjJwcHFob2o4dGZVbDkxajJscmJtWjlaRjlxYjFPS2ZWMVpjM3hTa0hPaG9teVlxR2hhZFY5V2xzZkJwTHlrazZ0a1ltcWx0NHRmWFdMSGZGaDlXR1NycHF0cXBhSEptcFdXeDVmS2dHNVdxMlJpYXFXaHlacTdXbzV6cE1ta1lXbXZ4YUppYllSc2FZbk51S3lPYmxad21LZXhwYUhKbXBXV3g4R2t2S1NUeFcxcW5tSmNpMWhlV1hoNGlNSnVZV2pEcXExWlhIZHVncHpPdVZaMmFWaGZxYWxxcGFISm1wV1d4OEdrdktTOWFhbXFucVZUaTFseVhvaU5hWXBZaEtsdGFxQnZYSUp1V0ZYSGUyMjhwSk9yWkdKcXBiZlFYMmxYYzQ2c2RtOWFYNk93bjJlaHZKcGFXWVovY0hobGRLdGtZbXJMbFlSdFlWZUZ3YUc4YVdabnBiaHFwYUhKdEtHWWozNVlnVkpuZkdTd3IyaHZobzJWVjNsOGNYMkRsYXRoWXE5eGJaQ09sWmJId2NxRHJGWm5wNm1wZWFlTFdWeGlpSHh6aTNCU1hwT3J3S1dreVZKU1lvS1BXR3RwWDNDbnNaNmxWWWhkWGxxeGw1VEVycU9ya3JGcWFHeU5XNGRlaUkxcGlsaUVxVzFxb0c5Y2dtNVlWY2ZFcElGWlgycTJxcTFaWEhkdWdwek91VloyYVZoZnFhbUVjVmlMbW1OZHgzTnVkNE5iYkppbm5GbU95NU9kWkkxOFo1QnBXS3RoWXFodlVtWlNVbUtDajFocnJwcWpsckN2Wm0yRVlidkF6cjlwZTIxcFhhbTFxRmlQeDVKWVdZNkxVb0Z6WjI3SFhLOXdZSUthc0phQ2ZtMk9VbFo4cnBlOHBWV0lYVjVhc1pldGljcFhhYWxpYXFXaHI1TzdVM0oxWlk2a2s2dGtqR2FqaTJxQWs1Ykh3YVNTckdWdWxwU3ZjbHgzVTNld2MzTnBqb205Y0s2cm5sbGNWbTVZaWMyT2FaQnZYbTZ5Y0t0WllHVnNXR2xTczJpQlVsSmpzM0JqbzF5Q1cyTmRjMjVvZ1ZoU2JLMnVtbWlQeDVKWVdZNkxVb0Z6WjI3SFhLOXdZSUthc0paemMybU9pWk5ucGFXcGNiZkptcFhBem54WmVHVnBvNjZ4bzFsZWkyOVhscnJCYTN0bFZXZXdvODJsb2NtYXU1cDZ3YVM4cEwyblZGbHFvS0YxVm1oWGhYeUl2S1NUcTJSaWFxVzN6YXFscDhmRXBJUmxmcXRrWW1xbG9jbWF1NXEzeXFUSnBHRmkwV0pxcGFISm1wV1dzWWFreWFSV1hyQ2p3S1doeVpxN21yYkJvYnhVVmwrelltcWxvYSthbFpiTHYzWlhocE5tcjVhZFdIN0htckNXZ25WWWRYaVRxMlJpaEZxWmQxOVpYNHR1bW5adldsK2pwNzFTVllodllsOVZ3YUc4VWxadnJhNjlwVldJWFY1YXNaZXRpY3BYYWFsaWFxV2hyMTVmVThmQnBMeWtrNnRraks1dlhNbWFsWmJId2FTOHBKT3JaSXltYkZQSnA1VlNnb3RsYTFoYmNLMlV6SEZWZElDVmxzZkJwTHlrazZ0a1ltcWxvY21hdTJLTmZHMTZjWEpkcjdHdVdXeHFtRmxUZFlCemtHeFlZcExFcG5Gc1k1cXdsbk56YVhWaVhvcVNzYWxwYlhSNW4xV05lRmgwWjFxSFpHSnFwYUhKbXBXV3g4R2t2S1NUcTRxV3FHaFloMWQwbklOOFZuMXpaMk9ucTV5RFZZMXZkNWE2d1ZoMmFWcHRzY05vWmxPUWJsMVZqbFdrdktTVHEyUmlhcVdoeVpxVmxzZkJ5b3RYWUcrbHFyMXhZSWRaWVhYTmZXbU9aWVJmckttalUzK05WbWgweDhTa2kxZGdiNldxdlhGZ2gxbGhkYzE2Ym5WWVczQ3R6bXFsb2NtYWxaYkh3YVM4cEpPclpHS0VhVk5rWVY1MHpYMXBqbVdFWDZ5cG8xTi9qVlpvZE1mRXBJQnVkbkN2eUdobVU1QnVYVldPVmFTOHBKT3JaR0pxcGFISm1wV1d4OEhLZ1hGYWY2dWxxWEYreTE1WVpJWnVXSFJuV2wzQ3JxWlllOG1ubFZPS2VIaHpZMkJudzNDeGIxaDFVbFpmYThHa3ZLU1RxMlJpYXFXaHlacVZsc2VYVTR0cFlWK3NxYU5UZjh0ZVdHU0dibGgwWjFwZHdxNm1XSHZKcDVWcGVIeHVrR3hZWXBMRWFHWlRrRzVkVlk1VnBMeWtrNnRrWW1xbG9jbWFsWmJId2NwMmFWdGZaS2F2VjJCV2JsMVZqbytDZUhCbWtXU29vNldoeVpxVmxzZkJwTHlrazhXcGxhWm9vY21hbFpiSHdhU1NyYUtyY0ZOcXNiRFJjVmhjemM1U2QzQmdqR1JmYWxsVGhGTlRXMmFQYjNkb1oxN1BjTEZ2V0hWU1ZsOXJ3YVM4cEpPclpHSnFwYUhKdEp5bng3V1Z2TENpbzVlbnFLK3VkMWxoWFdqQm9ieFlZVzZ0cEtlRWs0SllYR0tQZW0xWXBKT3JaR0pxcGFISm1wV1dzWHhUZUdWWnEyRmluVlpTaFZ0ZGlZdUFZbmR3ZUttbnNLTlpXWUpUZ1piSHdhUzhwSk9yWkdKcXBiZkFYNlNXdXNGb2RvbFlhTVp3c1c5WWRWSldYMnZCcEx5a2s2dGtZbXFsb2NtMHFhZkh4S1NCY1ZwL3E2V3BjWDdMWVY5ZmMzbG5kWkNUcTJSaWFxV2h5WnFWbHNlWGs3eWhrMXlUcDZoWldZSlRZM2pOZW01MVdGdHdyYzVxcGFISm1wV1d4OEdrdktTOWI2Nm5hcVdoeVpxVmxzZkJwTHlrdlZaa1ltcWxvY21hbFpiSHdhUzhwSk9yaW02ZWIxeVFYR0IzZVhKdmdGaG1pRzZwcUd4dGtXRmNlc2ZFcEpCdVZtS2lyOHRUVW9wZWFXTnN3YVM4cEpPclpHSnFwYUhKbXBXV3g4R2t2S1M5cDVpd3IyeGZqSHVmVlkxNFdIUm5Xb2RrWDJwWlU0UlRVMXRtd2FTOHBKT3JaR0pxcGFISm1wV1d4OEdrdktTOXA1T1pxV2xna1kxaFY0bHljRit1V0dtdGxxSm1XRzJhc0paNGltK0FaVnQ4c0tPc2JsVmltcFdXeDhHa3ZLU1RxMlJpYXFXaHlacVZsc2VYc0lCdWRuQ3Z5R2htVTVCdVhWV09WYVRKcEZkcHlhbXBoNkhKbXBXV3g4R2t2S1NUcTJSaWFxV2h5WnFWd010OGNYVjRYR3l2cnMydldvdFRhVjZFZUpDOG9aTnVzYXUrYWw2S1ZuS1d4OEdrdktTVHEyUmlhcVdoeVpxVmxzZkJwSkt3WkZ5cHNKNXRXcEJzYzV5RWMyMlFiRmhpMEdKWHBXNTJYMTlpajNwdGlvS1RxMlJpYXFXaHlacVZsc2ZCcEx5a2s2dGtZb1Jhb2J5YVdWTjFnSE9RYkZoaWtzU21jV3hqbXBXV3g4R2t2S1NUcTJSaWFxV2h5YlJmVTQrTnBJQnBhV3F6bHFKbVdIZDhZVnB5VzZTUWIyR3JwcXRxcGFISm1wV1d4OEdrdktTOWFhbXFucVZjZFZ0cGFjZDdiYnlrazZ0a1ltcWx0OUJmYVZkempxeDJiMXBmbzdDZlo2RzhtbHBaaG45d2VHVjBxMlJpYXN1VmhHMWhWNFhCb2J4cFptZWx1R3Fsb2NtMG9aaUNkV2QvYjRldFpGOXFhSEdBanBXV3g4SEt1S0pxYXJDU2JLV2t5VmhlV1c3QnBMeWt2YWRpbHFKbVdIZDhZVnB5VzZLOG9aTnVzSmFqZWFISm1wWEFnTGxwZUdkWWFMaGNxRzVZZFYxWWlYaDFaWkZUV29Ga1gycFpXWUpUWTNpTGRWbGVhVjl3cDdHZXBWV0lYVjVhc1pkd2RXNlRsbVNtcjFkZ1ZtNWRWWTZQZ25od1pwRmtycXRpVW8yMG5KaUVjMjJRYkZoaTBHUmlhRjZRY0dOVFdJMXBYNXBXWnFXcGFxQ2hnbGhjWW85NmJWaWtYMnFqc2FiTHQ5Qm5sWmlDaUdtNnBLNnJyckd0aktITm5HSmlqM3B0V0tTWnE2V1VyM0JnWnB5VnE4ZDhjSkJ0aDZ1YmFxaHVXSFZkV0luQnptSjllSk9XWkxDcGJHMkdYNEpwaTRCWmkyMkpxN0Nqclc1VnI3UzduM3FYc0lCdVZxdGtZbXJMbU5GemlGT0xlbWQzV0pPclpHSnFwYUhKdEp5ZWpYSnRrR05oWHFaaVY2VldobHRUV291QWc3eWtrNnVLYm15Tm44bW5sVk55ZFdWdXBKT3JaSXhtbzEyTFUxTnZnbGFrVlhtVGJyQ3BzVzZOeDVxd2xvSjFXSFY0azZ0a1lvUmFtWVZZWEZoK2ZJdkNibUJpbUtXdmNsT1FXNERBc1gxdWdjcWFiNjZuYXFXaHliU2Nub0oxWjM5dmg1V1hzYTV2V0ZLYWxaYkh3YVM4cEwyaWJMQ3BiRzJHV0doVXozVndmV05qcTJSaWFzdGNqVnhjYVk1cmJaR2taMml1WWxlbFhJMWNYR21PYTIyUnBKT3JaSXhqclhoVVgyRlZoSEpZdkc1Z1lwaWxxRmhieVZaVVdZeDF5b0ZaWlY5a1gycG9WWWRUWWw5VmVGbThjRkpzcjY2RXk1aDh0RmxjZ3NHa3ZLUzliNjZuYXFXaHlacVZsc2VYYUhacGs2dGtZbXFsb2NtYWxaYkhsM0IxYnBPV1pMQ29ibjV1Z0hSZmMzTmx2S1NUcTJSaWFxV2h5WnFWbHNmQnBKS3RtMStqcDZodlVvWnRYSExCYzI1M2czeVJ4YXVlYjJESm1wV1d4OEdrdktTVHEyUmlhcVdocjFoWVhuUEJiblp2ZElUR3c2TlpVNGlhVjEvSHdhUzhwSk9yWkdKcXBhR3ZYMkphZ3NHa3ZLU1RxMlJpaEdsVGhKcVZsc2ZCcEx5a2s2dGtZb1NzWFl0ZmxaYkh3YVM4cEpPclpHSnFwYUhKbXJ1Znp0R2t1SlNiWUttd2FKTnZpbTVTVTFXNWtuWnZaMStaeEtWaVdJMTlxMmlDam5sNFpXWmZrcXZBcGFISm1wV1d4OEdrdktTVHEyUmlhcVdoeVpxN244K1BhWGh3WUYyWXNLbUNYSGR2YVdhR1hwcUthV1Irc0tPZldXK1FrSldXeDhHa3ZLU1RxMlJpYXFXaHlacVZsc2ZCeXJXc1lXaXRscTF2YklPU2FWbUNjMjUzZzYxdnFhNnVqSk4zWDJ4WGkzRndmV05naDI2Vm5HaG9pRmFGbHJyQmJuWnZkSVRHdzZOWlU0aWFsWmJId2FTOHBKT3JaR0pxcGFISnRGOVRqNDJrZG01Z2pNdkl5Mnh0aTF1VllveHpwSDV0azZ0a1ltcWxvY21hbFpiSGwyNkJiR2VycVphcldXN0pZRnlXeDhHa3ZLU1RxNHBycjFsZ2RXMmRYSXg0V0h0dVpuRmtYMnBxWG9oY1lWcUdYcVM4cEpQRmNLZWRjV0NEbXJDV2dveHdmWGFUcTJSaWhMR2ZoRlpXVll4dG9yeWhrMjZVbTc2bG9jbWF1NXJKaUdWNFZKV3JZV0tvYmw1d21wV1d4NWV3dW90NWltU3JubStBeDVxd2xvSjFXSFY0azZ0a1lvUmFtWVJXVmxXTWJacDJiMXBmbzZlOWIxaUlkNVdyeDFhR1hXMW5hY1ducG1aYWlvNlZXb1orYjNqS3ZXZXRzR3Fnb1l0WVhubHdXNFYxV0dGcVpLNnJZbEtOdEx1ZmVwZG9kbW1UcTJSaWhHbFRoSnFWbHNmQnBMeWt2YUtvc0srbG9jbWFsWmJId2FTOHBKUEZxTEN2cGFISm1wV1d4OEdrdktTVHEyUmlhc3VZdDVpbG5uTjRaWSt1WEZ5bGxtcWxvY21hbFpiSHdhUzhwSk9yWkdKcXBhSEp0RmxjZ3NHa3ZLU1RxMlJpYXFXaHlacVZsc2ZCcEx5a3ZXK3VwMnFsb2NtYWxaYkh3YVM4cEpPclpHSnFwYUhKbXBXV3g1ZG9kbW1UcTJSaWFxV2h5WnFWbHNmQnBMeWtrNnRrWW1xbG9jbWFsWmJIbDJoMmFaT3JaR0pxcGFISm1wV1d4OEdrdktTVHEyUmlhcVdoeVpxVmxzZkJwTHlrdlc2eG81eUhmc3RWVWw5M3dhRzhhVjVxa3NqTnIzRjNVcFdXeDhHa3ZLU1RxMlJpYXFXaHlacVZsc2ZCcEx5a2s2dGtZbXFsb2NtYWxaYkh3Y3BwcldkY3JhNXRwWlc0a21CZGczTmxpcTViWDZXdnRWbHVrRmFWcThkMlkzVlVrMmVscGFseG9jbWFsWmJId2FTOHBKT3JaR0pxcGFISm1wV1d4OEdrdktTVHEyUmlhcVdoeVpxVndJMThiSkNrbzZ0ZVlwNVNXSTJkbFZTT3dhUzhwSk9yWkdKcXBhSEptcFdXeDhHa3ZLU1RxMlJpYXFXaHlacVZsc2VYYUhacGs2dGtZbXFsb2NtYWxaYkh3YVM4cEpPclpHSnFwYUhKbXBXV3g4R2t2S1M5YjY2bmFxV2h5WnFWbHNmQnBMeWtrNnRrWW1xbG9jbWFsWmJId2FTOHBKT3JaR0pxcGFISnRKeGdpWEtrdUZoa1lyQnFubE5jZGxoY25JSjFZbjFZazZ0a1ltcWxvY21hbFpiSHdhUzhwSk9yWkdKcXBhSEptcFdXeDhHa3ZLU1RxMlJpYXFXaHliUmZVNCtOcExXaVoxMmxzcTlTWUdlY25YZDRXSnB5WW1DcnFMQ3JwWitMY1ZSbVdIUnBrSTJWcTJGZmFtaFVpSGlmWUlseXBINXRrNnRrWW1xbG9jbWFsWmJId2FTOHBKT3JaR0pxcGFISm1wV1d4OEdrdktTVHEyUmloRzVkeVpPY25vMThVb0J3V21QRGxxK0dwM1pZWmxkM2JuR0JXRnFqazVTalpIR1FtbDlmeDNkaWQ2U2ZlR1NVcVdlaHlacVZsc2ZCcEx5a2s2dGtZbXFsb2NtYWxaYkh3YVM4cEpPclpHSnFwYmQ4WlpXcng0MVRkWENUWjZXbHFYR2h5WnFWbHNmQnBMeWtrNnRrWW1xbG9jbWFsWmJId2FTOHBKT3JaR0pxcGJlTFgxMWl4NDV1ajJWamZMR25ubXloZzFPVmxzZkJwTHlrazZ0a1ltcWxvY21hbFpiSHdhUzhwSk9yWkdKcXk1akhiVjlsaHBGemVXbG5nbUpxcm5GWWtYMXBhWGw0aG9CdVdwRmFrcXR3b1lWWVZKWjNnSEc4b1pOY3JwbXJWWTZNWDJsZngzVmxlMjlmcTJSaWFxV2h5WnFWbHNmQnBMeWtrNnRrWW1xbG9jbWFsWmJId2NxMW9tTnEwV1JpYVZXUVVuSmllSTl0WG1oaFlzWmNyMkpnZVcxYWFJeUtwTW1rWTJxeFlxWmtYb3BXbFpiSHdhUzhwSk9yWkdKcXBhSEptcFdXeDhHa3ZLU1RxMlJpYXN0VGhGSnBsbk9PYVlwbFZtbGtxS09sb2NtYWxaYkh3YVM4cEpPclpHSnFwYUhKbXBXV3g4SEtrbWhoYm1SaWFxV2h5WnFWbHNmQnBMeWtrNnRrWW1xbG9jbWFsY0NEYzJtOHBKT3JaR0pxcGFISm1wV1d4OEdrdktTVHEyUmlhcVdoeVpxVndJTnphYnlrazZ0a1ltcWxvY21hbFpiSHdhUzhwSk9yWkdKcXBhSEptcFdXeDhHa2ttaGhibVJpYXFXaHlacVZsc2ZCcEx5a2s2dGtZbXFsb2NtYWxaYkh3YVM4cEpPclpHSnFwYmVGbXFGaWpIK2t5YVJuWEszR25sSmNkMXRZWE1lMVdJdHBaV3Fwc0dxbG9jbWFsWmJId2FTOHBKT3JaR0pxcGFISm1wV1d4OEdrdktTVHEyUmlhcVdoeVpxVmxzZVhib0ZzWjZ1WWxhT0piWFpmWTFlQ2M2VElwRmVycHF0cXBhSEptcFdXeDhHa3ZLU1RxMlJpYXFXaHlacVZsc2ZCcEx5a2s2dGtZbXFsb2NtMFdGSnlqVzEyWjFLR2JtdW9ibGgxVTJKZFY3TllpbVdEWDYreHZHbFlpbGhVVzNKWnJwQnZWYXR4WXFodVdIVlRZbDFYczFTS2JKdXJZV0t1cFZXSVhWNWF4OEdrdktTVHEyUmlhcVdoeVpxVmxzZkJwTHlrazZ0a1ltcWxvY21hbFpiSHdhUzh5bUZ1ckpacXJKOTFiRlNHYzNKdmFtaGFhSzZqcDFoNXg1SlpXbzU1ZzVCVFpXTEdwcWhzZTc5dVhsakhmVzU5cEZaZWtwWnFvS1RKazVOL1pyK3NnVmhtYmEyVW5sbUFkVjkyc0hOeVlyeG1XcXRrWW1xbG9jbWFsWmJId2FTOHBKT3JaR0pxcGFISm1wV1d4OEdrdktTVHhhK21hcXlZMFZoWWFJTjFiWFNEWjI3SFhKeG9YWTFaZDJsNWZGMTljR09qazVTalpIR1FtbDlmeDQxdmVxU2ZlR1NVcVdlaHlacVZsc2ZCcEx5a2s2dGtZbXFsb2NtYWxaYkh3YVM4cEpPcmlyQ3ZiVzNKYkZoU2kzS0dpMUpXVXFXdW1xVmJrSnFWbHNmQnBMeWtrNnRrWW1xbG9jbWFsWmJId2FTOHBMMmlZcFdjYUdpSVZvV1l6MzF3ZFd4MFg1T1VvNGRkaTFOM3NJSitaWXhUWEYydm1XcWdvWGRmV1ZxTVcxT0thV3Bxc0pKcWNXQ0dXV0dXeDhHa3ZLU1RxMlJpYXFXaHlacVZsc2ZCcEx5a2s2dUtVbDJsbFkxVFg1YTZ3VmlMYlhkZms2ZWNaRnlMbXFGaWVIeFNmV2xocTdDanJXNVZ5WnFWbHNmQnBMeWtrNnRrWW1xbG9jbWFsWmJId2FTOHltRnVySlpxVlcrUm1sZGZ4OEdrdktTVHEyUmlhcVdoeVpxVmxzZkJwTHpLbXEyWWxLdDFiWXBaZzFLT2NtNTljV2FEWW1xdWNWaVJmV2xwZVhpR2dHNWFrVnFVcTIxZXlWNWZWOGVQWlhSams1WmtrcHh0b1kxYlVsMkx3YVM4cEpPclpHSnFwYUhKbXBXV3g4R2t2S1M5WGFtV3JXUnZpRkp5bkhsOFhYMXdnMmVscGFtUmszWnNXRytHZFhTOG9aTmRwYXF0cFZXSVhWNWF4OEdrdktTVHEyUmlhcVdoeVpxVmxzZkJwTHpLWUc5a2xaNXVmM1ZpV0h5T2pXNWRycHFqbHJDdlptMkVZWlZUaTNoc2o2U1RxMlJpYXFXaHlacVZsc2ZCcEx6S21xT3VzYU5aWG90dlY1Nk5pbVdNVTZGa2s2T2VwYUhKbXBXV3g4R2t2S1NUeGE2bm9sbWhoRzVVWW5qQlpuV2trNnRrWW1xbG9hKzBXR0tHalZPOG9aTmNtTEhNV1dtRWVGeGlqV0N1dGF4cGFhbXBubWhheVpxVmxzZkJwTHpLbW02WW81NVNtWXRaWEdLSWMxbCtwSzZycTZXclkxV05XM0tXeDhHa2tyQldYTENqc0tXa3lWOW9Xb1pycEx5a2s4VndaSzl4V29KWmlaakh4S1NCVkdwL1pHSnFwYmZObkd4WGk1R2l2S0dUYWErbHc2V2h5WnE3bXNtT1dIZUNaMU9wMEdwc2JZdDdrNWE2d1dsNFdGcC9aR0pxcGJkK2tsaGFoSHB2Y0pwaGFLMldyV2lPaTFOVWU4ZkVwSXRZWUkyWW1xK1BYSTFoVmwxendYQjlZMkJuaW95RXk1aDh0RmxjZ3NHa3ZLUzlvcWl3cjZXaHlacVZsc2ZCeW9CdVZxdGtZbXFsb2NtYWxaYkh3Y3Exa3FHYmJKYWpaR3JMVldKWGM4R2t2S1NUcTJSaWFxV2h5WnFWbHNlWHlvQnVWcXRrWW1xbG9jbWFsWmJId2FTOHBKUEZiYWFvYUtISm1wV1d4OEdrdktTVHEyUmlhcVdoeVpxVndJTnphYnlrazZ0a1ltcWxvY21hbFpiSHdhUzhwSk9yWkdKcXBiZUZXRmlXeDhHa3ZLU1RxMlJpYXFXaHlacVZsc2ZCcEx5a2s2dGtZbXFsdDRSWFZHaGxYcTVwcldScGw2T2FVcDdKbHFTZWluSm9kbVZscWF5V3EzQ0dkbGhtVjNlT3BNbWtWbWFsbE5DQ2szVlpYbWpId2FTOHBKT3JaR0pxcGFISm1wV1d4OEdrdktTVHEyUmlhcVdoeVpxVmxyRnphWFJZazV0a1lHcFNVM0piWlduSXdXWjFwSk9yWkdKcXBhSEptcFdXeDhHa3ZLU1RxMlJpYXFXaHlacVZsckY5Ym9Ha2s2dGtZbXFsb2NtYWxaYkh3YVM4cEpPclpHSnFwYUhKbXBXV3NYMXVnYVNUcTJSaWFxV2h5WnFWbHNmQnBMeWtrNnRrWW1xbG9jbWFsWmJId2FTOHlwcGZyNUtkcFpWMldHWlhkNDZza0ZKV1hLNnJhR2hWaDF0cGxzZkJwTHlrazZ0a1ltcWxvY21hbFpiSHdhUzhwSk9yWkdKcXBhSEptcFdXeDhHa2ttNVdZNWhpYkc5cWlHcUNXNEtOamJxa3JwWmtwNmRrYzh0dVhtWjR3V1oxcEpPclpHSnFwYUhKbXBXV3g4R2t2S1NUcTJSaWFxV2h5WnFWbHNmQnBMektZRzlrYTJPdFU0UnNXVnFPZVlPUWFYaVZrN0NoWkhGV1YxaGlick5VZlpHaGJxT2ptbEpXZDFsbW5uaVBiWDFVazJtdFlwNXVjWGFhb1kzSGoyOStwSk9yWkdKcXBhSEptcFdXeDhHa3ZLU1RxMlJpYXFXaHlacVZsckdFVzd5aGsxeXVtYXRWYnNsV1ZGbU1kYVM4cEpPclpHSnFwYUhKbXBXV3g4R2t2S1NUcTJSaWFxV2h5WnE3WElKNVdMeFlaRzZUc2FaaW9ZTlRsWmJId2FTOHBKT3JaR0pxcGFISm1wV1d4OEdrdktTVHhZcW1xR2loeVpxVmxzZkJwTHlrazZ0a1ltcWxvY21hbFpiSHdhU1NhR0Z1WkdKcXBhSEptcFdXeDhHa3ZLU1RxMlJpYXFXaHlacVZsc2ZCcEpKb1lXNWtZbXFsb2NtYWxaYkh3YVM4cEpPclpHSnFwYUhKbXBXV3g4R2t2S1NUcTRxYm5teHRpMStWcThlTlU0RlRZR2VqWW1xbG9jbWFsWmJId2FTOHBKT3JaR0pxcGFISm1wV1d4OEdrdktTVHEyUmlhcVdocjJGVVc4ZkVwSkJUV205a1ltcWxvY21hbFpiSHdhUzhwSk9yWkdKcXBhSEptcFdXeDhHa3ZLU1RxMlJpYXFXM2kxOWRZc2VOVTNWb2s1ZGtxYXR3b1lOVGxaYkh3YVM4cEpPclpHSnFwYUhKbXBXV3g4R2t2S1NUcTJSaWFxV2h5WnE3VTRPTVdIVnVXR3JSY0dOdlVwQnVYR21NY2E2UVVsSjdtTEdwYzEyUVdWOVhpb3lNdGwxbllwaXdyNldVeVZoZVgzTjRVM2Qwb1YrdnNaeXRvYnlhVmxlS3dYQjlZMkJuWkdKcXBhSEptcFdXeDhHa3ZLU1RxMlJpYXFXaHlacVZsc2ZCcEx5a2s2dUtzSzl0YmNtVGsySjVnSFNRYjJCOXFLdXBiMkNNYjMyWXozMXdkV3gwWDVPVW80ZGRpMU4zc0g2TmJaQnVWcXVvc0t1bFhIUnNhWmE2eEtTMW9ucUtZbXF2V1d5SFUyTmljMkJZZ1lldFVwaXJubTljeVdCY2xzZkJwTHlrazZ0a1ltcWxvY21hbFpiSHdhUzhwSk9yWkdKcXBiZUtYcFdmenJsdWdWSlhaNjJxelZsY1lxUmlhSUtJWlhoMG9XNmpvNXBTVm5kWlpwNTRqMjE5VkpOcHJXS1RXVmgxV0ZpV3kyS2tpbTlacTJSaWFxV2h5WnFWbHNmQnBMeWtrNnRrWW1xbG9jbWF1NmE0d2JCNGJXR3JZV0tlVWxpRm1xRmllSHhUZDNCVXE3Q2pyVzVWeVpxVmxzZkJwTHlrazZ0a1ltcWxvY21hbFpiSHdhUzh5cHFqcnJHaldWNkxiMWVlaTNWbGUxU1RxMlJpYXFXaHlacVZsc2ZCcEx5a2s2dGtZb1RMbUlWWVdKYkh3YVM4cEpPclpHSnFwYUhKbXBXV3g4R2trbWhoYm1SaWFxV2h5WnFWbHNmQnBMeWtrNnRrWW1xbG9jbWFsY0RPYzI5MVdGcGNyN0pvV1crSWltbGRqRzlvZFc5aGFyR1h3cStFdUlWaVlvSjJZM1ZZbTJDcHNHaG9WSWhzZDNuSHhLU0JjVkpkeHNWb1dWS0tiSldXeDhHa3ZLU1RxMlJpYXFXaHlacVZsc2ZCcEx5a2s2dGtZbXJMVTRSU2FaYTN3WjY4VTJkdXE2V2pXWjdKWUZ5V3g4R2t2S1NUcTJSaWFxV2h5WnFWbHNmQnBMeWtrNnVLYTJKdlhIZGVZVitQWGxpQmg2MWNtS2VsWWxoVm1HSmlpSHhtZm9taGJxT2ptbEpXZDFsbWxyckJVNUJwWEd5dGxtcHhZSVpaWVpiSHdhUzhwSk9yWkdKcXBhSEptcFdXeDhHa3ZLU1RxNHByWW05U2tHNVNYSEo3ckhod1VteVVZbXFsb2NtYWxaYkh3YVM4cEpPclpHSnFwYUd2V0ZoZWM4RllkMjlscTZhcmFxV2h5WnFWbHNmQnBMeWtrNnRrWW9UTG1NZHVZMWRYalc5M2NsZGlyN0NyY0d4eG5KMVNpM2hzVzFoa1hhM0lybTlZWTZSalUzTitaWXBsVzJ4a3BxaGtvWGRmYVZtR2oyVjBZNU9XWkphcGJtL0pWbFJaakhXa3ZLU1RxMlJpYXFXaHlacVZsc2ZCeW9wcFoyeWxsS3R0ZnN0c1dHK0dkVlM4b1pOZHFaYXRaRytJVWxLV2k0QmpkM0NUcTJSaWFxV2h5WnFWbHNmQnBMeWt2VjJwbTZ0eGtZMWJVbDFyczYyNlUyVnVuYU9tZFovUlgxSmZkWTlwYTFoV2tGcW5wMlJheWFlVmFJS0laWGhVazJlbHBhbHhvY21hbFpiSHdhUzhwSk9yWkdKcXBiZUtYcFZpalh4V1lYRmxhc2F4bmxpQXk0R09sb0oxYlhSWGs2dGtZbXFsb2NtYWxaYkhsNjIwYm1CaW1LV29XRnZSV0daWGQ0NnVjMU5TWDJSaWFxV2h5WnFWd0xGOFdIMVlaS3RoWXA1dlhITi9ZR2lHVzIrUVdYS3B4OEZxcGFISm1wV1d4NWV0Z1ZoU1g1TnFxRzVZZFYxZlk0WEJvYnhyVkdxaXJxWmtmc21hbFpheHRXbUxjRkp4WkY5cWFHeU5XNGVXeDhHa2tyQ1ZickNwc1c2Tng1cXdsb0tSWFhDa2s2dGtqR2FqYUloV1paakh4S1IyYjFTQ1pHSnFwYmZObkdsY2dvdUp2SEZsYXNaaXFWbHNhSnlWcThkOGNKQnRoNnRrWW1yTFp0RmZZVldFY25qQ2JtQmltS1d2Y2xPUVc0REFzYmhodktKV1hKbXhvcU9odkpwZlhZaFlwTGlpWVdLbHoyeWxwTWxmWVdLT2JhU0RyR0ZvclphdGFJNi9yRk5YVThHaHZHNWdZcGlscjNKVGtGdUFsb3VBWTNkd3ZjVnRuNFN4WEhaV1ZGVEh4S1NBYVZ4c3I4NXFwYUhKdEtHbXY4R2h2R2x0WXJPdW8yUlRoMWRvWGxQQnBMeWt2YWRpWkdxZ29ZMVRWRnlKZEZsMGVKT3JaR0tFc1orT2JZbG1nbjV6WEtScWpXU25ybVIweVdOaFduSmJwSkJVV2wyanRXcFNXSkdPazVhNndXT0xhWGVyWkdKcXk1WEhwR0ppam4xcGlvT1ZxMkZpcjNGdGtJNlZsc2ZCeW9Pc1cxdWxsTEZrYjRpS3ExeU1lRmg3YVlSY21LdXVhRytHbXJDV2o1RmxpbWRTWGFXeW5WbFloVjlqV2NkMVpYdHZYOFdLYTVlbG41RmRZMWVDanJHQWJtWm9rbStjYUc1MG5KV3J4M052ZTQyVHAyS1ZubXhkaEd4eW1NZkVwSUZ3WjJLNFlwV3RVNHBUYVZtQ2JwcDZaWWVyWVdLb2JsaDFYVmlKZUkxdGdHbGxiR1N1cTJKU2piUzduM3FYWWJ5a2s2dUtuMnFsb2NtYWxaYkhsN0NBYmxhclpHSnFwYUhKbXBXV3g4SEtnRzVXcTJSaWFxV2h5WnFWbHNmQnBMeWtrOFZ0bjJxbG9jbWFsWmJId2FTOHBKT3JaR0pxcGFISnRLR1lrSDVwZEdPVnEyRmlxRzVlY0pxVmxzZkJwTHlrazZ0a1ltcWxvY21hbFpiSHdhUzhwTDJuV1hCYnBhVEpXRjVmYzRCU2tZaVRxMlJpYXFXaHlacVZsc2ZCcEx5a2s2dGtZbXFsb2NtMG9aaCtkWENSWm1SY3FhV3RXRzdKWGxoZmQzSmp2RzVXYnFKaW5XUlp5VlZmWDR1L3BNbWtaMm1wbHFodWZzbWFsWmJId2FTOHBKT3JaR0pxcGFISm1wV1d4OEdrdk1xZnJhS1h3cVZnYzJ4WWljZUZwSUJTWUd5VHE4NmpvYnlhV0ZwemVIaThwSk9yWkdKcXBhSEptcFdXeDhHa3ZLU1RxMlJpYXFXM2ZwSnNWSTZOYjFhYWVuNm9zS04yb2NtYWxaYkh3YVM4cEpPclpHSnFwYUhKbXBYQXpyOTBlbWhYYk11MXhYVit5bUZXbklPUGIzdFRXbTl2Y1ZSU2NYVnVYWmpQZlZKOWIxVmJyYTZ0V1Z4Mm1wV1d4OEdrdktTVHEyUmlhcVdoeVpxVmxzZVhib0ZzWjZ1b2xLdHVYM2xUWVZsemZGTzhabHFyWkdKcXBhSEptcFdXeDhHa3ZLU1R4VzFxcUc1WWRWMWZZNFhCb2J4clZHcWlycVprZnNtYWxaYkh3YVM4cEpPclpJeG1vMWFMVTRHV2ZwRnZXNktUbG1TbnBsbFlWWnFWbHNmQnBMeWtrNnRrWW9TeG40VllXR25Kd2FHOGJtQnN6V0pxcGFISm1wV1d4OEdrdk1wc3EyUmlhcVdoeVpxN2NjZkVwSXR1WUYrWWw4eWxvY21hdTVxQ2puQjlacE9XWkthdmFsNktkcFdXeDhIS3VKU2ptbVJmYW1obmtJMWhYNFp6WW5sWlczOWtZbXFsdDgyY3BhV3l6NWJMbDZ1VFZWbGZrNis0bVo2d2czaFlnVk5rYXB5a25LT2h2SnBoWDRaellubFpXMzlrWW1xbHQ4MnFxSmE2d1dtQ2JZUnVwNk9uaktISm1wWEF5NytUeEpXbG5GWmFZWld2dGJHbnI4eXltb0J0WjI2VGxhdGRYM2VjbGF2SGZHZDljWHFyWkdKcXk1WEhYR2greDRCV2ltbUVxNmF4YW5GY2kxaFVYbWpCYUlwdlZGeXR4bXlscE1sZFlsTmp3YVM4cEwybllxU2ZqYUdJY0dOVFdMK2t5YVJXWjVpcnZxV2h5WnE3Y2M5NVZIMVNXR3FTbzdxYlU0cFRhVm1DYm1pS2IxUmNyYVpxb0tHUmFsUm9oSUJTZlhSWFhhK2xuV3hkeVZaVVdZeDF5cEt0YnF0aXA1eGtiSGh0b0dtQ2VtV0xVMVptWW1KWHBWT0tYWHlXeTc5d2dXNWhhcXpGYW1sdmlsMWlYMk8vcE1ta1ZtZVlxNzZsWnRGWVhsOXpmbWxybWxWcXVHSlhwVk9LVTJsWmdtNW9pbTlVWEsybWFuRmdobGxod0xHNFlaSmhrNnRrWW9SZ29jbWFsWmJId2FTU3NGZHBxV0pxcGFISm1wV1d4OEdrdk1wWGFhbGlhcVdoeVpxVmxzZkJwTHlrazZ0a2pHTmdvY21hbFpiSHdhUzhwSk9yWkdKcXBhSEptcFhBeTc5cmUybGJiR0ppVjZWVGlsMThsc2ZCcEx5a2s2dGtZbXFsb2NtYWxaYkh3YVM4cEpPcmltNWZyN0RKcDVWY2pIaFlmVkptajJSaWFxV2h5WnFWbHNmQnBMeWtrNnRrWW1xbG9jbWFsY0RMdjExNGNHWnhrNVd2WWw1MGJaVlNnbmhVZDJPVGFhbW5yS1Z1aUZLVllZMTRjTHFrcnF1WXNLOVpVNHA5bFpiSHdhUzhwSk9yWkdKcXBhSEptcFdXeDhHa3ZLU1R4WEJrckZoNXlWdG5hSUp1cElpa1htcVNxYTl4WEZXY2xhdkhmSENRYlllclpHSnFwYUhKbXBXV3g4R2t2S1NUcTJSaWFxV2h5WnE3Y2MrSVpuVllZSWxheTc5cFU1Q1JsWmJId2FTOHBKT3JaR0pxcGFISm1wV1d4OEhLdGFKVlhzeWpvRk5jVnBsWVc4Mk5yN2VhWkZ1WWxxS2ptWVZzVkYySmtXMTRZMmR1azJKcXBhSEptcFdXeDhHa3ZLU1RxMlJpYXFXaHIxaFlYblBCYUlwbFlHMlVxNlppYllSdGxWU093YVM4cEpPclpHSnFwYUhKbXBXV3g1ZXR0RzVnWXBpbHFGaGJ5YWVWWVlpQVluaHdVb3hrWW1xbG9jbWFsWmJId2FTU3NKVmtycXZHcFdoNVdYS1l4OFNrZ1hCbllyaGlhcVdoeVpxVmxzZkJwTHpLbjYyb3NLOVNuOG1ubFZ5TWZvMjhwSk9yWkdKcXBhSEptcFhBZ01Ha3ZLU1RxMlJpaEZxaHZKcGlYSXlOV0pHQ2s2dGtZb1N4WEhaV1ZGVEh4S1NBYVZ4c3I4NXFwYUhKdEtHbXQ5Q2t5YVJXVmEyMXBteGdpMXhnWTQ5dHBMeWtrOFZ3WkZxV3JMZXdvcVcveVpYUG1hV2RWWEZwbTEyUWJsaHBlSUJjZWxLVnEyRmlwbXhnaTF4Z1k0OXRwTHlrazhWd1VsK2xwTWxmYTE5WWZHZDljWHFyWkdKcXk1WEhyYTJudWM2V3hKZWpuVmhaWUp5U3lxUlpYM044VTR0bGEyMlNaR3Fnb1lSaFZGdHV3YVM4cEwybllxU2ZqYUdJY0dOVFdNRm1kNlJmYnE2d3EyMWV5VlpVWDRoNFpuNlBsYXRoWXExU1hHV2FsWmJIbDdDNlltYURaS09nVTF4V25KV3J4M3h3a0cySHEyUmlhc3RtMFZKbFYzbDZaWXBsZzVXdXNhTlpYb1NOWUZkNWVtbDRhV2VyWVdLaVZXQjNZVlJvaG5GeGZWSllickNubnFWVmlGMWVXckdYcllta2xXK3VwNTJqb2J5YVgxMklXS1M0b2w5dXJyQ3JiWDdKVjFSb2hIeHdnWGlWcTJGaXIzRnRrSTZWY2M5emIzVllWRzZ6WEt4a2pjbW5sVnlNZUZoN2FZUm1wWlN4YUZXRWJwVmFobjV2ZU1xOW9xR01abWh1alZ0WGxyckJhSUZyVkdqUVltcWxvYStXazJtRWMyMlFXRlpjWW1KWHBWT0tYWHlXeDhHa2tyQ1ZYS2V3bzFsdGhJMlRscnJCYVhoWVduOWtZbXFsdDM2U1UxZFR4MWQzYUdGaXQySlhwYTJIVzRtV2k0QmpkM0M5eFcyZmhMRmNkbFpVVk1mRXBJQnBYR3l2em1xbG9jbTBvWmlDaUdtNnBLNnJyckd0aktISm1wWEF5NzlUZUdWbVhLMjRiS1dreVY5aFlvNXRwTHlrazhXYmFxeGtqYjl4WGxLTmVIZThvWk9jb3FPK3BWV0lYVjVhc1pldGljcWZicE91cTJlaHZKcFpVNUIrYjFpa2s2dGtqR2FqWEhadlhsN0p3YUc4Ym1Cc3pXSnFwYUd2bHBOY2pvQ1J1cVN1cTZtdW5teU55WnFWbHJHR3JIcGxoNVdYc2E1dldGS2FzSmE1ZjJWd3BGOXFvN0dteTdmUVo3dWFnbzV3ZldhVGxtU21yMnBlaW5hVmxzZkJ5cmlpWUhHdXEyeWxwTWxZWGxsdXdhUzhwTDJuWXJDcGJHMklWMk5kaFhPTnVxU3VxNm11bm15TnlacVZsckdHckhwbGg1V1hzYTV2V0ZLYXNKYUpnSGk4Y0ZKc3I2NkV5NWlGV0ZqQWczTnB2S1NUcTRwcnJtOWN5WnFWbHNmQnBMekttcUpaY0ZxbGxzbGhYMTkzdVZKM2IxOXhicXFlWkZUSm1KK1d5Y0dhZjI1YWUySnFyM0Z0a0k1cFUxakhaMzE0V0dtdHNtcWxvY21hbFpiSHdhUzhwTDJpYkxDcGJHMkdXR2hVejNWd2ZXTmpxMlJpYXFXaHlacTdwcmZSbGJ5cWs2SnNxYWhza1k1c1htVnpmSTZRYVhpVnRNNXFvS0dDV0Z4bXgzVmxlMjlmcTJSaWFxV2h5WnE3VW8xOHBJRlpZV0tZc0tsaW9ZdGZYV0xIZW1Wd1oyRml0R0tlYmxQSllGeVd4OEdrdktTVHE0cHJYNit4MFc1Y1YzU3phNHRsWjZ0a1ltcWxvY21hdTEyRHdXbVJVbWVycWE2amJXckptcFdXc2Jpc2RtOWFYNk93bjJlWmkzRlVabml6YTR0bFo4V0thNjV2WEsrVGNKYkh3YVNTc0tLYVpGOXFhR2VRaldsdWdtMmt2S1NUcTJSaWFzdVZ3WnF3bG5pTWJZQmxoYXRrWW1xbG9jbWF1NXJPdjVoYW1IV2Z3bVZzcldtRWNtQmRlWHV1eTFKZ1o2L0ZhcUNoZDFsaFhXakJwTHlrazZ0a1lvU3huNUJnWEdYSndhRzhibUJzeldKcXBhSEptcFdXc2JXaXViR1RsYWV3bzNXZnlhZVZVNHVOYlhDa2s2dGtZbXFsb2E5bG5WV0diWnFQYjFkcHJibHFvS0dDVzRsVmpYaDB2S1NUcTRwclltOVNrRzVTWEhKN3JIaHdVbXlVaklSbVlGVmhYMTlYd1hCOVkyQm5pb3hqYVZPRXRGbGNnc0drdktTOW9xaXdyNldoeVpxVmxzZkJ5clZUWTNGa2NHaWxuOG1rZ29abHY2eUJjR2RpdUphdmNxZUNXNGxwZDF1a3ZLU1RxMlJpYXFXaHlacTduODl6YjNWWVZHbVpxR0p4VlloZFpaYkh3YVM4cEpPcmlxYW9hS0hKbXBXV3g4R2trbWhoYm1SaWFxV2h5WnFWbHNmQnBKS3RaR1prY1dxVnNibXJuV2lNY25CK3JsdGZwYTlxb0tGMmFsZVd4OEdrdktTVHEyUmlhcVdoeVpxVndJMThiSkNrbzZ0ZVlwMXdvWVZZVkpiSmoybDZjV1pwWW1KWG9LSFFiV0NlZ3BGZGtLUlhhYVZpcFc2aGcxT1Zsc2ZCcEx5a2s2dGtZbXJMbUlWWVdKYk91V21SY0ZLQm1LZlJtMXlDVzJOVGRXQlNnV2hoYnJKaXFGTnNkVjlqbHM2NWJuZHRaMnl1bDdDdFZZMWJVbWJIeEtTTGNaT25xN0ZxY1dDR1dXR1d4OEdrdktTVHEyUmlhcVczaTE5ZFlzZDhaMzFTVm1IRmxLOXBVNFNNbFZTT3dhUzhwSk9yWkdLRXJKK0VZVlJvZ291RmltbFhhYW0wYksxZGpWTmRlWE9PVW5XR1YybXR5RlJUWElKYlgxZUt3V2gyWlpOZHFhbXJiMkNNbXJDV2ducGxpbWxwaXBLbnJtOWNWNXBoVjRoeWNMeWtrNnRrWW1xbHQ5Q2NZMU9FZ0c1OWtWWmZwYlN2Y0dCM2dKT2VnM1Z0ZElOblhKS3IwR2xUa0lDcmFYT0FXR3VrcnF1U3A3RmtVNGhYbFZxR2ZtOTRwSk9yWkdKcXBhR3ZiV1Ywa0g1bGVuQmZhcVppVjZWdWVXQ1ZXb1orYjNpa2s2dGtZbXFsb2E5ZVgxUEhmRmwyYldkcHI2VnFiMXlSYnBWVmhtMVRqSWFUWDYrd2FtZFl5WnFWbHNmQnBMekttcDV1VW1KWldJaHhuMkY0Z0ZpOHBKT3JaR0pxcGJlS1hwVlRjbzlZdkdsZllxeVphcVdoeWJTY25vMXliWkJqWVY2bWFxaFdZSGx0bjJGNGdGaVN5cHB2cnFlRWFWT0VtcFdXeDVkWGQyNlRsbVN0cld5TmRXMVVXc2ZCcEx5a2s2dGtqRnFscE1sdFdGdUdqMmE4cEpPclpHSnFwYmQyWDJCWGVYdWt5YVJrVzhhdHJXUmZqVlpVVk1mQnBMeWtrNnRraktob1dYV2FwSmE2dzZSelkxcC9tSldyY2FITW1tWmRqY0ZtZGFTVHEyU01ZNjFXaGxsaFdjMk9iN3loazJDdnNHcHhZSVpaWVpiSHdhU1NsWk9XYTJLZGFGU0liRmVXeDhHa2txMmJhYStybm1KVGRHQ2RZb2g4Ym5admRKV29wNXBWWEhXTlkxT0RjMmxxcmxac3JaaWNhSTZMYjRQQXNkR2t5YVJrVzhhdHJXUmZqVlpVVk1kMVpYdHZYOFZ0YXFWaVVvMWRuMm1Nd2JETXBLNnJxNldqZVcxMlcyR1d5NDVwZVdWbGNXU3VxMkpTamJTN240TnphWkt0YnF0a1ltckxsYmlybGF2SGZGcDFjMmRUcWJacXBhSEptcFdXeDVld3hLU3VxNU9YbzJsZ1Y1cVZsc2ZCcEx5a3ZhZHRaRjZEcldldWM1bkp1VnlCakY1b2txaG9rbStLVmw1NXg4U2tpbTlmYU1OaWFxV2h5WnFWbHJHMW9vRm5abXFuWkdxZ29ZdFpVbi9Id2FTOHBKT3JaSXhtbzVUTW1xdUpWMXVpdktHVGJyQ1dvM21oeVpxVmxzZkJwSkpibTNDbHRsUldVb1ZZWElYSHhLUi9aWWRjbE1ocXBhSEp0SnllalhKdGtHTmhYcVpxcG5GZ2htcTd3SVNBZUl0VWVhdXdvNjF1VmErMG5HdXh0Wnk4b1pOY21hdXVaSS9KbXBXV3NiV3R1cGgxbjhKV3pLS2YwV0pZZm9weVVuNnVwRjJ2cnFtQ29ieWFZMTJMY29POHBKT3JpbTVzYjF4NVdhQmhpSEp3dXFTdXE2NnhyWXloeVpxVndNdS9VNHRwWDFLcHpXeWxwTWxmWVdLT2JhUzhwSlBGbTJxeFpJMi9jVjVTalhoM2tzcWFiNjZuaEt4a3lacVZsckcxYVpGU1o2dGhZcTl4WDRoaFZsZDVYYVM4cEpPclpHSnF5NVdFYjJOaXg4U2tnR2xmYmFXd3o2V2h5WnFWbHNmQnlyaXRtcTNHeU5DSGUyT2RrNTUvZkl4NWIyVnhibFdjYmxXS2ZaV2F6citZV3BoMW44SmxiSzFwaEhKZ1hYbDdyc3RTWUdldnhXSldYSXVZV0ZtTmZGbU5hWVJkcjY2cGdxRzhtbU5kaTNLRHZLU1RxMlJpYXFXM3pheVZxOGVPVTRGdVhHeXRxcjVvVm9wc2FZbkh3YVM4cEpPclpJeG1yS3U0bXFHbXo0cHBkcTVlWXNpM2FxQ2hkbTljVW9adlVvRnVaV2pEWW1xbG9jbWFsWmF4dGFMTG5LS2RVMWhTbHJHM3JxYWt2ckt2d21oYVg2bVZuV1JwaDJ5VGxyckJibmRqZXF0a1ltcWxvY21hdTVySmYxbFVwRkpoa3FlOW82RzhtbGhhYzNoNHZLU1RxMlJpYXFXM2ZwSmZYWE9OV1ZwdVZsdlBscU5wZkw5eFhsS05lSGU4cEpPcmltdGliMUtRYmxKY2NudXNlSEJTYkpTTWhLeGRpMSs3bjdlNVhYdHVWbDJsa3AxdllIZU9XRldHZEkyQWJtWm9rcW1sWW1CbmJsaUp3WXB2Z0c1YWdHUmlhcVczMEpKZlhZNk5ZM1paV2FPd3JxdGljYSswbkppSmpJeThaV2xkcWJWc3JWeU1YMTJDYzN4endvMkdiNjZyd2N1MzBHZTdtbnJCYVl0d1VuRmtYMnBTYklwWGJGeU1jNFc4c0ZaZWtwWnFvS0dGWDJGWWhuT0p2RnVUbG1TVXIxS015WnFWbHJHMWFaRlNaNnRoWXA1dlhIZGJaV21OZ0ZKd3BKT3JaSXhtbzdEQnFxeWp0OCtZenBPcG1saFZXNjZTdjE1Y1lvS09VMzFjVlYxaVlsZWxYWXR2WG1pRWRtTjlncE9yWkdLRXNacTdibDlkaGJLZ2dXaFNZY2xnYkt5c3RLeWhvN0xQc05HWnBhT2lxWnlqcEhkWllWMkl3VmgyYjFtWFoySlhwVytLVW1salpzR2t2S1M5cDFsVmFxQ2hoR1JjaVkxeVkxV2trNnRrakdhanI3S3hwNmkveVpuS2xhYWNYRkpicnBLL1hseGlnbzVUZlZ4VlhXSmlWNlZUaWwxOGxzZkJwSkt3Vm1lWXE3NVdVb1ZZWEdYSHhLU0JjR2RpdUdKcXBhR3ZaWjFsakgxdWRYZFdYNldubklLbmNJOVpYSTVxcE1ta2FHaW9zS04yb1kxYlVsMkxsOHExcmFPaFZXSm1sYXk0bXFHanM5Q3NXb2VGWnErVXNLK3VkMWxoWFdqQnNMV1VwcDFrYm1HWnI4bVdxS0s1dVlKZmNsNW9rcWhva20rS1ZsNTV4N1dpZWxsN3E2V1luR2lPeDVKcFhJSjRhSDFTZUt0aFlxOXhiWkNPWmwyRGMyMlBwRjlxbzdHbXk3ZUZXRmpBYzNWWmkybGxxNjZVbjFsY2Q1cVZsc2VYYUhacGs2dGtZb1NzYjRoU1VwYkxmNlM0WjVPbmttSm1wcU4xV0Y1VXpNVlR3WjZWb3FoblptbWN6VjZZbm9sNlVycWhaV2l3c2EybGJZdFpWNnJFdVZoOWNXVm9wbkN4YjFoM2JtS1d6Yk9ra0hCbVhLbVVhcUNoZFZab2FZS1BwTHlrazZ0a1ltckxtSkNhb1YvUGYxbUxtbWRUcVpacW9LRjNXMTFaeDNWbGUyOWZxMlJpYXFXaHlacTduM1BCcXJ5dHBwNVNZbVNsZjh0c1hscU1YbGlLWldkY1pHOXFtS3kzbXB1V2FiTlNkM0Jnaktpd3I2Mmh6cHFvbzduQnFyeUNvVjJ2cnFtQ2JYZGJhV25QajI5M2NGbXBySmFyY0tHOG1sT1dpNEJqZDNDVHEyUmlhcVdoeWJTY1lzZTNwTFdacHAxa2JHcUdrM2RaWVYxb2pWSjlXR1NyY1dKZm1LL0psSlYxelk5dmVHOTBiNjZuWXFXV3lhK29xTWUzcEYrdVpXaXdzYzFaYjRodVlwNTVjbTk0WnFGam1LT25wYVRKWVpWYWhuNXZlS1NUcTJSaWFxV2hyNU5wbHRIQnJkR1pwYXRxWXJ5dmI0cFdYbmx6ajJXUVU1T21aRmRmazZIUG1vT2NlWEp3ZDROWGFhbHFhcXFodEsramx0SEJjclpTWUdldnhaNVRZSFZ0bldpTWNuQitybHRmcGE5cW9LRjNtbUZYaUhKd3ZLU1RxMlJpYXFXMzBLdVZtcmJCc2J4c1ozQ3VwNmF0YVloWG4xNXpnSEc4cjVPaVZXSm5wVmpSbXJDV2M4RndmV05nWjJSaWFxV2h5WnFWd0l4OXBIUllXR21wcm1xeHNNbW5sVi9IajI5K3BKT3JaSXllWFZ4MW5aV3J4M2xZZjI1V1oyU3VxMkpTalpxVmxzZVhvcnFrcnF1WXJwOVNYSGVhWVZlSWNuQzhwSk9yaW11Y2JsV0tmVmxjZ3NHd2ltOWZhTU9XbkdSdGRwcWhZbjk4V0xSWVlXNnRwcXRUZXNsWVhsOXpmbTZSWnBObnBhV3BjYmV2azNEQXk3aWlZWWlxajFiR2JhT1pnVjk5VzR5UFpyYVRaV2l3c2MybHBNbFlYbGx1d2FTOHBMMm5iV1JlZzMxb28zU1p5YmxjZ1l4ZWFKS29hSkp2aWxaZWVjZkVwSFp2WjErWnhHcWxvY20wb1ovSnk0VmhuWEtTWTJSaVhWeHhWMTVvaGJPVGltOWZhTU5pVjZWdmhGNWhYWTk4WTMxd2c2dGtZbXJMbGRDY3AzUzRXNVZlbzVXam5LZkNjRkozWUorcGVYSndkNE9UbG1TV2ttaU55WnFWbHJHMXJicVhxcHRkeFZLaW45RmlXSDZLY2xKK3JxUmRyNjZwZ3FHOG1saGNqblZZa1krVHEyUmloTEdZeDM2bGVMZGZsTHVpbTFPcHlxZHViNE9Zb21pTWRXOWJwSzZycUxDZmJtK0NWVkpYYWNHa3ZLUzlwMjFrellLcVpxNXltY201WElHTVhtaVNxR2lTYjRwV1hubkh4S1NRYmxac284TnFwYUhKdEtHWWlZeU12R1ZwWGFtMWJLV2t5VjlnVjIzQnBMeWt2VlJzcDZkb1dWVmVXWGZCV0htQWJscUFpb3hqbzIrRWJZaGFob3hZaW0ySnJXeW5yV3hyZDErQ1lvSmFtb0Z4VW5Ca1gycFRYSGFQWVZkeWpWSjFkcE5ucGFXcGNiZlFuR0ppaG8xenVxeFdiSzJZbkdpT2RWOTJzSUowWlgra3JxdVRscXRaanNsV1ZGbU1kY3FLYVdwcXNMS21aRjZLZHA5cGVYeGRmWENEcTJGaXVwR2hqVnRTWFl1WHJicFRaVzZkbzZaMW45RmZVbDkxajJscldGYVFXcWVuWkZySnA1VnBlWHhkZlhDRHE3Q2pyVzVWcjVPVFU0aDRWb3BwaEdtWnRHeXRYSVpUWjJpQ2JsaUJoNjF1c2FPeHBhVEpYMUpmZFk5cGEyNW1mV1N1cTJKU2piUzduM3FYc011a3JxdXVzYU5aWUhkdmVaYkh3YVNTc0pWa282ZWlZcC9KcDVWY2pINk52S1NUcTRwdWJGeFZqVzlYYVhoOFkzdFpaS3VvcDY1a1VvMmFhV2FPajJOcm9wT1daSmFvYUcyTFdYS1d4OEdra3JDVmJabkthbVJyZDErQ21NZkVwSUZ3WjJLNFltcWxvYTlsblcrRmVGaDNqcTJDdWFhb2JJcXZ0SnllenJpaWZWbGZxYTZycTNDU2hWdGVXbzJLYjRDdloxeXBscXR4a25aZllsZUNkV21LcjNwK3FMQ2pkcEoyYjJKVGhJQllkMjk1cUxHeHJhOWZkRkpwWDRTeXI4SlRZMStZcW15dGJZU0JaV0p6V1pxQmNWSndiS21vYkc5MWJWbFhqSFdreWFSNmZxaXdvM2FoalZ0U1hZdVh5c2lrZzIyb3BxMktqbTZLY3AyRWVxNkFVbUJzazZ1dXJwSy9iV1ZpYzNta3dtaGxhS09WbzRtaGZacFRZMi9CWlk1U1ZueGtZR3F3bE1tYWxaYkh3YVM4cEpPclpHSnFwYUhKdExHV2lZeU1mVlpsYnJOeHIzQ1RkWm1lc0hpUldKQnNrNVd4bzV4bVhJMWZpWlo3d1dLUmpKTnFscFN2Y3FHN21xQ2J4OEdrdktTVHEyUmlhcVdocjZhVllYaHRWSUZqaEl0a204eWxYWVJxWGxxQ2kybGdwRytyb3BmQ3BXQnpiRmlKeDhPa3ViR1RxMlJpYXFXaHliU3hsczdCWFlHTGsyak9ZbUtsYm5aZllXK0NWcVRDVTJaZnBaYTlwV1hKWEdoK3g0QldpbW1FcTE1aVo3Q2h5WnFWd0x2QmdieFlZVzZXeDJwd2I0aUFsWkhIZkdoOVZuYXJXcWVuWkhySlpwVlljbG1rZlZabGJyTmlXS1dVekE9PQ=="
-local __LC_LAYERS = {"xor", "caesar", "reverse", "base64"}
+-- > Serva Hub | Game: Evade [ Farm Event ] <
+    -- > Serva Hub | Status: Keyless ( No Key ) <
+        -- > Serva Hub | Developed By @ScepTsk <
+            -- > Serva Hub | Telegram: https://t.me/ServaHub <
+                 -- > Serva Hub | Discord: https://discord.gg/CPKSKcddbP <
 
-local function __lc_bxor(a, b)
-  local r, m = 0, 1
-  for _ = 0, 7 do
-    local x, y = a % 2, b % 2
-    if x ~= y then r = r + m end
-    a, b, m = math.floor(a / 2), math.floor(b / 2), m * 2
-  end
-  return r
-end
+local WindUI = loadstring(game:HttpGet("https://github.com/Footagesus/WindUI/releases/latest/download/main.lua"))()
 
-local function __lc_xor(data, key)
-  local out, keyLength = {}, #key
-  if keyLength == 0 then return data end
-  for index = 1, #data do
-    out[index] = string.char(__lc_bxor(
-      string.byte(data, index),
-      string.byte(key, ((index - 1) % keyLength) + 1)
-    ))
-  end
-  return table.concat(out)
-end
+WindUI:Notify({
+    Title = "Serva Hub",
+    Content = "Script loaded successfully",
+    Icon = "check",
+    Duration = 3,
+})
 
-local function __lc_caesar_inv(data, key)
-  local shift = 0
-  for index = 1, #key do
-    shift = (shift + string.byte(key, index)) % 256
-  end
-  local out = {}
-  for index = 1, #data do
-    out[index] = string.char((string.byte(data, index) + shift) % 256)
-  end
-  return table.concat(out)
-end
+local RunService = game:GetService("RunService")
+local Players = game:GetService("Players")
+local LP = Players.LocalPlayer
+local Stats = game:GetService("Stats")
+local VirtualUser = game:GetService("VirtualUser")
 
-local function __lc_reverse(data)
-  return string.reverse(data)
-end
+WindUI:AddTheme({
+    Name = "Serva Hub",
+    Accent = Color3.fromHex("#C4C7CC"),
+    Background = Color3.fromHex("#0B0B0D"),
+    Outline = Color3.fromHex("#8C9097"),
+    Text = Color3.fromHex("#F1F3F6"),
+    Placeholder = Color3.fromHex("#9A9EA6"),
+    Button = Color3.fromHex("#A9ADB4"),
+    Icon = Color3.fromHex("#D6D9DE"),
+})
 
-local function __lc_rotate_inv(data, key)
-  local amount = 0
-  for index = 1, #key do
-    amount = (amount + string.byte(key, index)) % math.max(#data, 1)
-  end
-  if #data == 0 or amount == 0 then return data end
-  amount = amount % #data
-  return string.sub(data, #data - amount + 1) .. string.sub(data, 1, #data - amount)
-end
-
-local __lc_b64chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
-local __lc_b64lookup = {}
-for index = 1, #__lc_b64chars do
-  __lc_b64lookup[string.sub(__lc_b64chars, index, index)] = index - 1
-end
-
-local function __lc_b64dec(data)
-  data = string.gsub(data, "[^" .. __lc_b64chars .. "=]", "")
-  local out = {}
-  local buffer, bits = 0, 0
-  for index = 1, #data do
-    local char = string.sub(data, index, index)
-    if char == "=" then break end
-    local value = __lc_b64lookup[char]
-    if value == nil then
-      error("Invalid Base64 payload", 0)
+local function Gradient(text, startColor, endColor)
+    local result = ""
+    local length = #text
+    for i = 1, length do
+        local t = (i - 1) / math.max(length - 1, 1)
+        local r = math.floor(startColor.R * 255 + (endColor.R * 255 - startColor.R * 255) * t)
+        local g = math.floor(startColor.G * 255 + (endColor.G * 255 - startColor.G * 255) * t)
+        local b = math.floor(startColor.B * 255 + (endColor.B * 255 - startColor.B * 255) * t)
+        local char = text:sub(i, i)
+        result = result .. string.format('<font color="rgb(%d,%d,%d)">%s</font>', r, g, b, char)
     end
-    buffer = buffer * 64 + value
-    bits = bits + 6
-    if bits >= 8 then
-      bits = bits - 8
-      local byte = math.floor(buffer / (2 ^ bits))
-      buffer = buffer % (2 ^ bits)
-      out[#out + 1] = string.char(byte)
-    end
-  end
-  return table.concat(out)
+    return result
 end
 
-local __lc_ops = {
-  xor = function(data, key) return __lc_xor(data, key) end,
-  caesar = function(data, key) return __lc_caesar_inv(data, key) end,
-  reverse = function(data) return __lc_reverse(data) end,
-  rotate = function(data, key) return __lc_rotate_inv(data, key) end,
-  base64 = function(data) return __lc_b64dec(data) end,
-}
+local windowTitle = Gradient("Serva Hub", Color3.fromRGB(245, 247, 250), Color3.fromRGB(145, 150, 160))
 
-local function __lc_decrypt(payload, key, layers)
-  local data = payload
-  for index = #layers, 1, -1 do
-    local layer = layers[index]
-    local op = __lc_ops[layer]
-    if not op then
-      error("Unsupported encryption layer: " .. tostring(layer), 0)
+local Window = WindUI:CreateWindow({
+    Title = windowTitle,
+    Icon = "rbxassetid://108351258826772",
+    IconSize = 35,
+    Author = '<font color="rgb(255,255,255)">Evade</font>',
+    Background = "rbxassetid://134163642059081",
+    Transparent = true,
+    User = { Enabled = true, Anonymous = false },
+})
+
+WindUI:SetTheme("Serva Hub")
+
+pcall(function()
+    Window:SetBackgroundImageTransparency(0)
+end)
+
+pcall(function()
+    Window:EditOpenButton({
+        Title = "Serva Hub",
+        Icon = "rbxassetid://96742078632183",
+        CornerRadius = UDim.new(0, 16),
+        StrokeThickness = 2,
+        Color = ColorSequence.new(Color3.fromHex("#B4B4B4"), Color3.fromHex("#FFFFFF")),
+        Enabled = true,
+        Draggable = true,
+    })
+end)
+
+Window:Tag({
+    Title = "Keyless",
+    Icon = "lock-open",
+    Color = Color3.fromHex("#B4B4B4"),
+    Radius = 8,
+})
+
+local FpsTag
+
+pcall(function()
+    FpsTag = Window:Tag({
+        Title = "FPS: --",
+        Icon = "gauge",
+        Color = Color3.fromHex("#B4B4B4"),
+        Radius = 8,
+        TextSize = 11,
+    })
+end)
+
+local frames, lastTick = 0, os.clock()
+local fallbackFps = 0
+
+RunService.RenderStepped:Connect(function()
+    frames += 1
+    local now = os.clock()
+    if now - lastTick >= 1 then
+        fallbackFps = frames
+        frames = 0
+        lastTick = now
     end
-    if layer == "reverse" then
-      data = op(data)
-    elseif layer == "base64" then
-      data = op(data)
-    else
-      data = op(data, key)
+end)
+
+task.spawn(function()
+    while true do
+        task.wait(0.5)
+        if not FpsTag then continue end
+        local fps = fallbackFps
+        local manager = Stats:FindFirstChild("FrameRateManager")
+        local RenderAverage = manager and manager:FindFirstChild("RenderAverage")
+        if RenderAverage then
+            local ok, ms = pcall(function() return RenderAverage:GetValue() end)
+            if ok and type(ms) == "number" and ms > 0 then
+                fps = math.floor(1000 / ms)
+            end
+        end
+        pcall(function()
+            FpsTag:SetTitle("FPS: " .. fps)
+        end)
     end
-  end
-  return data
+end)
+
+local PingTag
+
+pcall(function()
+    PingTag = Window:Tag({
+        Title = "Ping: --",
+        Icon = "wifi",
+        Color = Color3.fromHex("#B4B4B4"),
+        Radius = 8,
+        TextSize = 11,
+    })
+end)
+
+task.spawn(function()
+    while true do
+        task.wait(0.5)
+        if not PingTag then continue end
+        local ping = LP:GetNetworkPing() * 1000
+        pcall(function()
+            PingTag:SetTitle("Ping: " .. math.floor(ping + 0.5))
+        end)
+    end
+end)
+
+local Tab = Window:Tab({
+    Title = "Information",
+    Icon = "info",
+    Locked = false,
+})
+
+local Tab2 = Window:Tab({
+    Title = "Main",
+    Icon = "house",
+    Locked = false,
+})
+
+local Tab3 = Window:Tab({
+    Title = "Visuals",
+    Icon = "eye",
+    Locked = false,
+})
+
+local Tab4 = Window:Tab({
+    Title = "Settings",
+    Icon = "settings",
+    Locked = false,
+})
+
+local telegramSection = Tab:Section({ Title = "Telegram Channel", Icon = "send" })
+
+local telegramParagraph = telegramSection:Paragraph({
+    Title = "Serva Hub",
+    Desc = "Official channel of Serva Hub",
+    Image = "rbxassetid://96742078632183",
+    ImageSize = 50,
+    Thumbnail = "rbxassetid://122571887362570",
+    ThumbnailSize = 100,
+    Locked = false,
+    Buttons = {
+        {
+            Icon = "send",
+            Title = "Copy Link",
+            Callback = function()
+                if setclipboard then
+                    setclipboard("https://t.me/ServaHub")
+                    WindUI:Notify({
+                        Title = "Telegram | Serva Hub",
+                        Content = "link has been copied successfully",
+                        Duration = 1.5,
+                        Icon = "check",
+                    })
+                end
+            end,
+        }
+    }
+})
+
+local discordSection = Tab:Section({ Title = "Discord Channel", Icon = "messages-square" })
+
+local discordParagraph = discordSection:Paragraph({
+    Title = "Serva Hub",
+    Desc = "Discord Channel of Serva Hub",
+    Image = "rbxassetid://96742078632183",
+    ImageSize = 50,
+    Thumbnail = "rbxassetid://122571887362570",
+    ThumbnailSize = 100,
+    Locked = false,
+    Buttons = {
+        {
+            Icon = "send",
+            Title = "Copy Link",
+            Callback = function()
+                if setclipboard then
+                    setclipboard("https://discord.gg/CPKSKcddbP")
+                    WindUI:Notify({
+                        Title = "Discord | Serva Hub",
+                        Content = "link has been copied successfully",
+                        Duration = 1.5,
+                        Icon = "check",
+                    })
+                end
+            end,
+        }
+    }
+})
+
+local creditsSection = Tab:Section({ Title = "Credits", Icon = "user-round-search" })
+
+local creditsParagraph = creditsSection:Paragraph({
+    Title = "Credits:",
+    Desc = "This Script Fully Made By @ScepTsk",
+    Thumbnail = "",
+    ThumbnailSize = 80,
+    Locked = false,
+})
+
+local MainSection = Tab2:Section({ Title = "Main", Icon = "house" })
+
+MainSection:Toggle({
+    Title = "Auto Farm Event",
+    Icon = "play",
+    Type = "Toggle",
+    Value = false,
+    Callback = function(state)
+        _G.AutoFarmEvent = state
+
+        task.spawn(function()
+            while _G.AutoFarmEvent do
+                local player = game:GetService("Players").LocalPlayer
+                local character = player.Character
+                local root = character and character:FindFirstChild("HumanoidRootPart")
+
+                if root then
+                    pcall(function()
+                        local tickets = workspace.Effects.Tickets:GetChildren()
+                        if #tickets > 0 then
+                            root.CFrame = CFrame.new(tickets[1].HumanoidRootPart.Position)
+                        end
+                    end)
+
+                    pcall(function()
+                        local closest, dist = nil, 30
+                        for _, entity in pairs(workspace.Players:GetChildren()) do
+                            if entity:GetAttribute("AI") == true and entity:FindFirstChild("HumanoidRootPart") then
+                                local mag = (root.Position - entity.HumanoidRootPart.Position).Magnitude
+                                if mag < dist then
+                                    dist = mag
+                                    closest = entity
+                                end
+                            end
+                        end
+
+                        if closest then
+                            local spawns = {}
+                            for _, spot in pairs(workspace.Map.ItemSpawns:GetChildren()) do
+                                if spot.Name == "ItemSpawn" then
+                                    table.insert(spawns, spot)
+                                end
+                            end
+                            if #spawns > 0 then
+                                root.CFrame = spawns[math.random(1, #spawns)].CFrame
+                            end
+                        end
+                    end)
+                end
+
+                task.wait(0.2)
+            end
+        end)
+    end
+})
+
+
+
+local toggleNextBots = MainSection:Toggle({
+    Title = "Anti NextBots",
+    Icon = "play",
+    Type = "Toggle",
+    Value = false,
+    Callback = function(state)
+        getgenv().AntiNextBots = state
+
+        if state then
+            task.spawn(function()
+                while getgenv().AntiNextBots do
+                    local char = Players.LocalPlayer.Character
+                    local hrp = char and char:FindFirstChild("HumanoidRootPart")
+                    if hrp then
+                        local nearest, nearestDist = nil, 30
+                        local playersFolder = workspace:FindFirstChild("Players")
+                        if playersFolder then
+                            for _, bot in ipairs(playersFolder:GetChildren()) do
+                                if bot:GetAttribute("AI") == true and bot:FindFirstChild("HumanoidRootPart") then
+                                    local d = (hrp.Position - bot.HumanoidRootPart.Position).Magnitude
+                                    if d < nearestDist then
+                                        nearest, nearestDist = bot, d
+                                    end
+                                end
+                            end
+                        end
+
+                        if nearest then
+                            local map = workspace:FindFirstChild("Map")
+                            local itemSpawns = map and map:FindFirstChild("ItemSpawns")
+                            if itemSpawns then
+                                local list = {}
+                                for _, obj in ipairs(itemSpawns:GetChildren()) do
+                                    if obj.Name == "ItemSpawn" and obj:IsA("BasePart") then
+                                        table.insert(list, obj)
+                                    end
+                                end
+                                if #list > 0 then
+                                    local pick = list[math.random(1, #list)]
+                                    hrp.CFrame = pick.CFrame
+                                end
+                            end
+                        end
+                    end
+                    task.wait(0.2)
+                end
+            end)
+        end
+    end
+})
+
+local antiAFKConn = nil
+
+local ToggleAntiAFK = MainSection:Toggle({
+    Title = "Anti AFK",
+    Icon = "play",
+    Type = "Toggle",
+    Value = false,
+    Callback = function(state)
+        if state then
+            if not antiAFKConn then
+                antiAFKConn = Players.LocalPlayer.Idled:Connect(function()
+                    VirtualUser:CaptureController()
+                    VirtualUser:ClickButton2(Vector2.new(0, 0))
+                end)
+            end
+        else
+            if antiAFKConn then
+                antiAFKConn:Disconnect()
+                antiAFKConn = nil
+            end
+        end
+    end
+})
+
+local uiVisible = true
+local function toggleUI()
+    uiVisible = not uiVisible
+    pcall(function()
+        Window:Toggle()
+    end)
 end
 
-local function __lc_b64(payload)
-  local chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
-  local lookup = {}
-  for index = 1, #chars do
-    lookup[string.sub(chars, index, index)] = index - 1
-  end
-  payload = string.gsub(payload, "[^" .. chars .. "=]", "")
-  local out, buffer, bits = {}, 0, 0
-  for index = 1, #payload do
-    local char = string.sub(payload, index, index)
-    if char == "=" then break end
-    local value = lookup[char]
-    if value == nil then
-      error("Invalid encrypted payload", 0)
-    end
-    buffer = buffer * 64 + value
-    bits = bits + 6
-    if bits >= 8 then
-      bits = bits - 8
-      local byte = math.floor(buffer / (2 ^ bits))
-      buffer = buffer % (2 ^ bits)
-      out[#out + 1] = string.char(byte)
-    end
-  end
-  return table.concat(out)
-end
+MainSection:Keybind({
+    Title = "Toggle UI Keybind",
+    Value = "H",
+    Callback = function()
+        toggleUI()
+    end,
+})
 
-local __lc_loader = (loadstring or load)
-local __lc_source = __lc_decrypt(__lc_b64(__LC_PAYLOAD), __LC_KEY, __LC_LAYERS)
-local __lc_fn, __lc_err = __lc_loader(__lc_source, "@protected_script")
-if not __lc_fn then
-  error(__lc_err or "Failed to load protected script", 0)
-end
-__lc_fn()
+
+local VisualsSection = Tab3:Section({ Title = "Camera & Lights", Icon = "eye" })
+
+local Lighting = game:GetService("Lighting")
+local FullBrightSaved = nil
+
+local toggleFullBright = VisualsSection:Toggle({
+    Title = "FullBright",
+    Icon = "play",
+    Type = "Toggle",
+    Value = false,
+    Callback = function(state)
+        if state then
+            if not FullBrightSaved then
+                FullBrightSaved = {
+                    Brightness = Lighting.Brightness,
+                    ClockTime = Lighting.ClockTime,
+                    FogEnd = Lighting.FogEnd,
+                    GlobalShadows = Lighting.GlobalShadows,
+                    Ambient = Lighting.Ambient,
+                    OutdoorAmbient = Lighting.OutdoorAmbient,
+                }
+            end
+            Lighting.Brightness = 3
+            Lighting.ClockTime = 14
+            Lighting.FogEnd = 1e9
+            Lighting.GlobalShadows = false
+            Lighting.Ambient = Color3.new(1, 1, 1)
+            Lighting.OutdoorAmbient = Color3.new(1, 1, 1)
+        else
+            if FullBrightSaved then
+                Lighting.Brightness = FullBrightSaved.Brightness
+                Lighting.ClockTime = FullBrightSaved.ClockTime
+                Lighting.FogEnd = FullBrightSaved.FogEnd
+                Lighting.GlobalShadows = FullBrightSaved.GlobalShadows
+                Lighting.Ambient = FullBrightSaved.Ambient
+                Lighting.OutdoorAmbient = FullBrightSaved.OutdoorAmbient
+                FullBrightSaved = nil
+            end
+        end
+    end
+})
+
+local Slider = VisualsSection:Slider({
+    Title = "Custom FOV",   
+    Step = 1,
+    Value = {
+        Min = 70,
+        Max = 100,
+        Default = 70,
+    },
+    Callback = function(value)
+   
+local Event = game:GetService("ReplicatedStorage").Shared.UserData.Remotes.SetSetting
+Event:FireServer(
+    "FOV",
+    value
+)
+    end
+})
+
+local RunService = game:GetService("RunService")
+
+getgenv().StretchConn = getgenv().StretchConn or nil
+getgenv().StretchValue = getgenv().StretchValue or 0.80
+
+local toggleStretch = VisualsSection:Toggle({
+    Title = "Camera Screen Stretch",
+    Value = false,
+    Callback = function(state)
+        if getgenv().StretchConn then
+            getgenv().StretchConn:Disconnect()
+            getgenv().StretchConn = nil
+        end
+
+        if state then
+            getgenv().StretchConn = RunService.RenderStepped:Connect(function()
+                local cam = workspace.CurrentCamera
+                if cam then
+                    local cf = cam.CFrame
+                    cam.CFrame = CFrame.fromMatrix(cf.Position, cf.RightVector, cf.UpVector * getgenv().StretchValue, -cf.LookVector)
+                end
+            end)
+        end
+    end
+})
+
+local inputStretch = VisualsSection:Input({
+    Title = "Screen Stretch",
+    Value = "0.80",
+    Type = "Input",
+    Placeholder = "0.80",
+    Callback = function(input)
+        getgenv().StretchValue = tonumber(input) or 0.80
+    end
+})
+
+
+local SettingsSection = Tab4:Section({ Title = "Optimization", Icon = "settings-2" })
+
+SettingsSection:Slider({
+    Title = "FPS Unlock",
+    Step = 5,
+    Value = {
+        Min = 15,
+        Max = 240,
+        Default = 60,
+    },
+    Callback = function(value)
+        if setfpscap then
+            pcall(setfpscap, value)
+        end
+        if setfflag then
+            pcall(setfflag, "TaskSchedulerTargetFps", tostring(value))
+        end
+    end,
+})
+
+local SetSetting = game:GetService("ReplicatedStorage").Shared.UserData.Remotes.SetSetting
+
+local Toggle = SettingsSection:Toggle({
+    Title = "Anti Lag",
+    Icon = "play",
+    Type = "Toggle",
+    Value = false,
+    Callback = function(state)
+        pcall(function()
+            SetSetting:FireServer("LowGraphics", state)
+        end)
+    end
+})
